@@ -13,6 +13,8 @@ Neither skill submits applications. You review the files and apply yourself.
 
 ## What you need
 
+These skills use the open Agent Skills format, so other AI tools may be able to load them. However, the tracker, browser steps, and file access are written for Claude, and I haven't tested them anywhere else. Pull requests that add support for other tools are welcome.
+
 - A Claude account with skills and code execution turned on.
 - The Claude desktop app, open on your computer. The skills read and write a folder on your computer and open job postings in the app's built-in browser.
 - Artifacts with database storage, for the tracker page. Without it, the skills still write shortlist files, but there's no tracker.
