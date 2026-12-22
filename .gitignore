@@ -1,0 +1,15 @@
+# Personal job search files. Never commit these.
+Career Detail.md
+Source Files/
+Shortlists/
+Tailored/
+seen.txt
+signature.png
+*.docx
+*.pdf
+
+# Built skill packages
+*.zip
+*.skill
+
+.DS_Store
